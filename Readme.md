@@ -1,0 +1,1 @@
+Building a file/directory watcher in go, currently only supports Windows
